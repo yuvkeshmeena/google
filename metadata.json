@@ -1,0 +1,6 @@
+{
+  "name": "Cloudflare Auth Lab",
+  "description": "Interactive Google OAuth 2.0 learning lab and live sandbox for Cloudflare Pages, Workers, and D1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
